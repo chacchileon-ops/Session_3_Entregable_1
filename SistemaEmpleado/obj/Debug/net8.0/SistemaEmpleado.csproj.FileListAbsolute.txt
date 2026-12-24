@@ -1,0 +1,14 @@
+C:\Users\cchacchi\source\repos\SistemaEmpleado\SistemaEmpleado\bin\Debug\net8.0\SistemaEmpleado.exe
+C:\Users\cchacchi\source\repos\SistemaEmpleado\SistemaEmpleado\bin\Debug\net8.0\SistemaEmpleado.deps.json
+C:\Users\cchacchi\source\repos\SistemaEmpleado\SistemaEmpleado\bin\Debug\net8.0\SistemaEmpleado.runtimeconfig.json
+C:\Users\cchacchi\source\repos\SistemaEmpleado\SistemaEmpleado\bin\Debug\net8.0\SistemaEmpleado.dll
+C:\Users\cchacchi\source\repos\SistemaEmpleado\SistemaEmpleado\bin\Debug\net8.0\SistemaEmpleado.pdb
+C:\Users\cchacchi\source\repos\SistemaEmpleado\SistemaEmpleado\obj\Debug\net8.0\SistemaEmpleado.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\cchacchi\source\repos\SistemaEmpleado\SistemaEmpleado\obj\Debug\net8.0\SistemaEmpleado.AssemblyInfoInputs.cache
+C:\Users\cchacchi\source\repos\SistemaEmpleado\SistemaEmpleado\obj\Debug\net8.0\SistemaEmpleado.AssemblyInfo.cs
+C:\Users\cchacchi\source\repos\SistemaEmpleado\SistemaEmpleado\obj\Debug\net8.0\SistemaEmpleado.csproj.CoreCompileInputs.cache
+C:\Users\cchacchi\source\repos\SistemaEmpleado\SistemaEmpleado\obj\Debug\net8.0\SistemaEmpleado.dll
+C:\Users\cchacchi\source\repos\SistemaEmpleado\SistemaEmpleado\obj\Debug\net8.0\refint\SistemaEmpleado.dll
+C:\Users\cchacchi\source\repos\SistemaEmpleado\SistemaEmpleado\obj\Debug\net8.0\SistemaEmpleado.pdb
+C:\Users\cchacchi\source\repos\SistemaEmpleado\SistemaEmpleado\obj\Debug\net8.0\SistemaEmpleado.genruntimeconfig.cache
+C:\Users\cchacchi\source\repos\SistemaEmpleado\SistemaEmpleado\obj\Debug\net8.0\ref\SistemaEmpleado.dll
